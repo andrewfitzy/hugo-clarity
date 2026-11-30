@@ -1,13 +1,11 @@
 [en]
   title = "Clarity"
-  label = "English" # label was added in Hugo v0.158.0
-  LanguageName = "English" # LanguageName was deprecated in Hugo v0.158.0
+  label = "English"
   weight = 1
 
 [pt]
   title = "Claridade" # just for the sake of showing this is possible
-  label = "Português" # label was added in Hugo v0.158.0
-  LanguageName = "Português" # LanguageName was deprecated in Hugo v0.158.0
+  label = "Português"
   weight = 2
 
   # tip: assign the default language the lowest Weight
